@@ -1,147 +1,265 @@
-# PROJECT HANDOVER — 2026-12-26
+PROJECT HANDOVER — MAS MAIL DIGITAL
 
-## 1. Identitas
-Nama: MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM  
-Repository: https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM  
-Tanggal catatan: 2026-12-26  
-Bahasa kerja: Indonesia  
-Perangkat utama: HP Android, browser, dan aplikasi mobile.
+System: MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM
+Last Updated: 2026-12-27
+Repository: https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM
+Working Language: Indonesian
+Primary Device: Android phone, mobile browser, and mobile applications
+Document Status: UPDATED — READY FOR NEXT PHASE
 
-## 2. Tujuan besar
-Membangun sistem standar yang reusable untuk mengelola berbagai proyek software dengan AI. Targetnya bukan sekadar menyelesaikan satu aplikasi, tetapi membangun kemampuan dan sistem permanen yang terdokumentasi.
+---
 
-Cakupan standar:
-1. Project Planning
+1. Tujuan Proyek
+
+Membangun sistem kerja profesional yang dapat digunakan berulang kali untuk mengelola berbagai proyek software menggunakan beberapa AI.
+
+Tujuan utama bukan hanya menyelesaikan satu aplikasi, tetapi membangun kemampuan, dokumentasi, dan sistem kerja permanen yang dapat digunakan untuk proyek-proyek berikutnya.
+
+Sistem harus:
+
+- Dapat digunakan lintas proyek.
+- Tidak bergantung pada satu akun AI.
+- Memiliki dokumentasi sebagai sumber kebenaran.
+- Memiliki pembagian tugas AI yang jelas.
+- Memiliki version control dan backup.
+- Memiliki pengujian serta audit keamanan.
+- Memiliki prosedur pergantian AI dan handover.
+- Dapat dioperasikan dengan mengutamakan Android.
+
+2. Cakupan Sistem
+
+Sistem terdiri dari 12 workstream:
+
+1. Project Intake & Planning
 2. Requirement Analysis
-3. System Architecture
-4. AI Team & Task Management
-5. Prompt Engineering
-6. Project Documentation
-7. Development Workflow
-8. Testing & Quality Assurance
-9. Security Audit
-10. GitHub & Version Control
-11. Backup & Recovery
-12. Deployment & Maintenance
+3. System Architecture & Technology Selection
+4. UI/UX Design
+5. AI Team & Task Management
+6. Prompt Engineering
+7. Documentation & Knowledge Management
+8. Development & Git Workflow
+9. Database & Backend
+10. Testing & QA
+11. Security & Privacy Audit
+12. Deployment, Monitoring, Recovery & Maintenance
 
-## 3. Cara kerja yang disepakati
-- Dokumentasi repository adalah sumber kebenaran.
-- GitHub menjadi pusat dokumen, prompt, template, checklist, kode, dan riwayat.
-- Google Drive atau penyimpanan terpisah menjadi backup tambahan.
-- Setiap proyek wajib memiliki testing, audit, backup yang dapat dipulihkan, prosedur pergantian AI, dan handover.
-- Utamakan cara kerja Android/browser.
-- Pengajaran bertahap, praktik lebih penting daripada teori panjang.
-- Jangan melompat tahap sebelum fondasi penting dipahami.
-- Jangan menyatakan pekerjaan selesai tanpa file dan bukti pemeriksaan.
+3. Arsitektur Percakapan AI
 
-## 4. Arsitektur percakapan AI
-### Master Control Room
-Percakapan utama ini berperan sebagai pusat kendali: tata kelola, SOP, roadmap, prioritas, pemeriksaan hasil, konsistensi dokumen, dan koordinasi. Bukan tempat utama untuk coding mendalam.
+MASTER CONTROL ROOM
 
-### Prompt Factory A
-Akan membuat prompt spesialis untuk workstream 01–06. Hanya membuat prompt, tidak menjalankan tugas spesialis.
+Percakapan utama ini bertanggung jawab atas:
 
-### Prompt Factory B
-Akan membuat prompt spesialis untuk workstream 07–12. Hanya membuat prompt, tidak menjalankan tugas spesialis.
+- Tata kelola sistem.
+- Roadmap dan prioritas.
+- Koordinasi antar-workstream.
+- Pemeriksaan hasil AI spesialis.
+- Audit konsistensi dokumentasi.
+- Persetujuan atau rekomendasi berdasarkan kewenangan.
+- Pengendalian handover dan kelanjutan proyek.
 
-### AI spesialis
-Setelah prompt disetujui, chat spesialis menjalankan tugas sesuai peran dan menghasilkan dokumen/artefak yang disimpan ke GitHub.
+Master Control Room tidak harus mengambil alih coding atau pekerjaan spesialis yang sudah memiliki penanggung jawab.
 
-## 5. Workstream
-01 Project Intake & Planning  
-02 Requirement Analysis  
-03 System Architecture & Technology Selection  
-04 UI/UX Design  
-05 AI Team & Task Management  
-06 Prompt Engineering  
-07 Documentation & Knowledge Management  
-08 Development & Git Workflow  
-09 Database & Backend  
-10 Testing & QA  
-11 Security & Privacy Audit  
-12 Deployment, Monitoring, Recovery & Maintenance
+PROMPT FACTORY A
 
-## 6. Tool ecosystem yang pernah disebut
-- AI: ChatGPT, Gemini, opsional Claude.
+Bertugas membuat enam prompt spesialis untuk workstream 01–06.
+
+Status terkini:
+REVISI SELESAI — LULUS AUDIT MASTER CONTROL ROOM — LAYAK DISETUJUI.
+
+Enam prompt dan README telah diperiksa langsung di repository.
+
+Persetujuan final Project Owner masih perlu dicatat.
+
+PROMPT FACTORY B
+
+Bertugas membuat enam prompt spesialis untuk workstream 07–12.
+
+Status terkini:
+SIAP DIMULAI — BELUM DIBUAT.
+
+Prompt Factory B hanya membuat prompt spesialis, bukan menjalankan pekerjaan workstream tersebut.
+
+Master Control Room akan membuat instruksi Prompt Factory B setelah fondasi tahap A disetujui dan sinkron.
+
+AI SPESIALIS
+
+Setelah prompt spesialis disetujui, masing-masing AI akan menjalankan pekerjaan sesuai ruang lingkupnya dan menghasilkan dokumen operasional yang disimpan di GitHub.
+
+4. Repository Sumber Kebenaran
+
+Repository resmi:
+
+https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM
+
+Aturan:
+
+- GitHub adalah sumber utama dokumentasi dan riwayat perubahan.
+- Periksa repository sebelum mengerjakan tugas.
+- Gunakan versi repository terbaru, bukan hanya riwayat percakapan.
+- Jangan membuat ulang file yang sudah tersedia tanpa alasan.
+- Jangan mengklaim perubahan tersimpan jika belum diverifikasi.
+- Backup terpisah tetap harus dibuat dan diuji pemulihannya.
+
+5. Struktur Fondasi Repository
+
+Dokumen utama:
+
+- "README.md"
+- "AI-START-HERE.md"
+- "docs/00-OPERATING-CHARTER.md"
+- "docs/01-WORKFLOW-AND-CHAT-RULES.md"
+- "docs/02-REPOSITORY-STRUCTURE.md"
+- "docs/03-QUALITY-GATES-AND-HANDOVER.md"
+- "docs/04-ROADMAP-AND-STATUS.md"
+- "docs/05-TOOL-ECOSYSTEM.md"
+
+Prompt:
+
+- "prompts/README.md"
+- "prompts/01-PROJECT-INTAKE-AND-PLANNING-PROMPT.md"
+- "prompts/02-REQUIREMENT-ANALYSIS-PROMPT.md"
+- "prompts/03-SYSTEM-ARCHITECTURE-PROMPT.md"
+- "prompts/04-UI-UX-DESIGN-PROMPT.md"
+- "prompts/05-AI-TEAM-AND-TASK-MANAGEMENT-PROMPT.md"
+- "prompts/06-PROMPT-ENGINEERING-PROMPT.md"
+
+Folder lain:
+
+- "templates/"
+- "checklists/"
+- "handover/"
+- "examples/"
+
+6. Hasil Pekerjaan Terakhir — Prompt Factory A
+
+Pada 2026-12-27, Master Control Room melakukan pemeriksaan langsung terhadap tujuh file Prompt Factory A.
+
+Hasil pemeriksaan:
+
+- Pembagian tanggung jawab spesialis sudah jelas.
+- Hierarki Project Owner → Master Control Room → AI Specialists sudah konsisten.
+- Aturan status pekerjaan dan persetujuan sudah tersedia.
+- Hubungan antara Planning, Requirement, Architecture, dan UI/UX sudah dijelaskan.
+- AI Team Management sudah mengatur DRI, dependensi, konflik file, dan handover.
+- Prompt Engineering sudah mengatur lifecycle, evaluasi, pengujian, versi, dan portabilitas.
+- Aturan Android-first, GitHub, keamanan, dan pelaporan sudah tersedia.
+
+Keputusan Master Control Room: LULUS AUDIT SUBSTANSI DAN LAYAK DISETUJUI.
+
+Catatan:
+Lulus audit Master Control Room tidak otomatis menggantikan persetujuan final Project Owner.
+
+7. Tool Ecosystem
+
+Alat yang dapat digunakan sesuai kebutuhan proyek:
+
+- AI: ChatGPT, Gemini, Claude.
 - Repository: GitHub.
 - Backup: Google Drive.
-- Backend/data: Supabase, Google Sheets, Google Apps Script.
-- Hosting/site: GitHub Pages, Google Sites, Hostinger; opsional Vercel/Cloudflare.
+- Backend/database: Supabase, Google Sheets, Google Apps Script.
+- Hosting: GitHub Pages, Google Sites, Hostinger, Vercel, Cloudflare.
 - Email: Brevo.
-- Analytics: Google Analytics (ini alat analitik, bukan AI).
-- Desain/diagram/uji: Figma, diagrams.net, Postman.
-- Monitoring/security: Sentry, Bitwarden.
-Tidak semua alat harus digunakan di setiap proyek.
+- Analytics: Google Analytics.
+- Desain: Figma.
+- Diagram: diagrams.net.
+- API testing: Postman.
+- Monitoring: Sentry.
+- Password management: Bitwarden.
 
-## 7. Repository dan status akses
-Repository: `masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM`
+Tidak semua alat wajib digunakan pada setiap proyek.
 
-Yang sudah diverifikasi pada percakapan sebelumnya:
-- Pembacaan `README.md` berhasil.
-- Isi README yang terbaca:
-  `# MAS-MAIL-DIGITAL-AI-SYSTEM`
-  `Master documentation and SOP for AI-powered software project management`
-- Upaya membuat file melalui integrasi GitHub gagal dengan HTTP 403 `Resource not accessible by integration`.
-- Karena itu, jangan mengklaim file apa pun dari paket ini sudah diunggah ke GitHub.
-- Pemilik proyek memilih jalur alternatif: buat ZIP, lalu unggah manual melalui GitHub dari Android.
+8. Aturan Kerja Wajib untuk AI Berikutnya
 
-Catatan keamanan: repository sebelumnya disebut Public. Jika tetap public, semua file dapat dibaca publik. Jangan unggah API key, password, token, data pelanggan, atau rahasia bisnis. Pertimbangkan repository Private jika sesuai kebutuhan.
+Sebelum bekerja:
 
-## 8. Isi paket fondasi yang disiapkan
-- `README.md`
-- `AI-START-HERE.md`
-- `docs/00-OPERATING-CHARTER.md`
-- `docs/01-WORKFLOW-AND-CHAT-RULES.md`
-- `docs/02-REPOSITORY-STRUCTURE.md`
-- `docs/03-QUALITY-GATES-AND-HANDOVER.md`
-- `docs/04-ROADMAP-AND-STATUS.md`
-- `docs/05-TOOL-ECOSYSTEM.md`
-- `templates/PROJECT-INTAKE-TEMPLATE.md`
-- `templates/AI-TASK-TEMPLATE.md`
-- `templates/DECISION-LOG-TEMPLATE.md`
-- `checklists/PROJECT-QUALITY-CHECKLIST.md`
-- `handover/PROJECT-HANDOVER-2026-12-26.md`
+1. Baca "README.md".
+2. Baca "AI-START-HERE.md".
+3. Baca dokumen fondasi "docs/00" sampai "docs/05".
+4. Baca dokumen handover terbaru.
+5. Baca roadmap terbaru.
+6. Periksa repository dan file yang sudah tersedia.
+7. Identifikasi status, dependensi, serta pekerjaan yang belum selesai.
 
-## 9. Status saat handover
-Selesai disiapkan dalam paket lokal:
-- [x] Fondasi charter dan prinsip kerja.
-- [x] Aturan workflow dan percakapan.
-- [x] Struktur repository.
-- [x] Quality gates dan standar handover.
-- [x] Roadmap awal.
-- [x] Tool ecosystem.
-- [x] Template intake, task AI, dan decision log.
-- [x] Checklist kualitas.
-- [x] Dokumen handover.
+Selama bekerja:
 
-Belum selesai:
-- [ ] Pemilik mengunduh dan mengekstrak ZIP.
-- [ ] Unggah isi folder ke root repository GitHub.
-- [ ] Periksa hasil unggahan dan tautan README.
-- [ ] Buat backup kedua di Google Drive/penyimpanan aman.
-- [ ] Buat Prompt Factory A untuk workstream 01–06.
-- [ ] Buat Prompt Factory B untuk workstream 07–12.
-- [ ] Review 12 prompt dari Master Control Room.
-- [ ] Jalankan workstream spesialis dan hasilkan SOP/template/checklist terperinci.
-- [ ] Pilot dengan satu proyek nyata.
-- [ ] Audit dan rilis sistem versi awal.
+- Jangan mengulang pekerjaan yang sudah selesai.
+- Jangan membuat file duplikat.
+- Jangan mengubah dokumen fondasi tanpa izin.
+- Jangan mengambil alih tanggung jawab workstream lain.
+- Jangan menyatakan pekerjaan selesai tanpa bukti.
+- Utamakan instruksi praktis yang dapat dilakukan melalui Android.
 
-## 10. Instruksi untuk akun AI berikutnya
-Mulai dengan membaca repository GitHub terbaru, terutama `README.md`, `AI-START-HERE.md`, `docs/`, dan file handover ini. Bandingkan dengan paket lokal ini dan gunakan versi repository yang paling baru jika ada perubahan.
+9. Tahapan Selanjutnya
 
-Jangan langsung membuat ulang semua dokumen. Pertama:
-1. Verifikasi apakah ZIP sudah diunggah.
-2. Periksa file yang ada dan tandai yang belum ada.
-3. Perbarui status roadmap berdasarkan bukti.
-4. Lanjutkan dengan membuat Prompt Factory A (01–06), satu deliverable yang jelas pada satu waktu.
-5. Minta Master Control Room mereview sebelum Prompt Factory B atau tahap spesialis dijalankan.
+Urutan resmi pekerjaan:
 
-## 11. Pesan pembuka yang dapat disalin ke akun AI lain
-Saya sedang melanjutkan proyek MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM. Bertindak sebagai mentor, system architect, dan Master Project Manager. Repository sumber kebenaran: https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM.
+Tahap 1 — Penyelesaian Persetujuan Prompt Factory A
 
-Tolong baca repository dan dokumen handover terlebih dahulu. Jangan mengulang pekerjaan yang sudah selesai. Saya menggunakan HP Android, jadi utamakan langkah browser/mobile dan jangan mewajibkan terminal atau komputer.
+- Project Owner memeriksa hasil audit.
+- Project Owner mencatat persetujuan akhir.
 
-Tugas pertama: verifikasi isi repository, cocokkan dengan roadmap dan handover, laporkan status aktual, lalu bantu saya membuat Prompt Factory A untuk workstream 01–06. Jangan lanjut ke tahap berikutnya sebelum hasil pertama direview dan disimpan di GitHub.
+Tahap 2 — Prompt Factory B
 
-## 12. Catatan perubahan setelah handover
-Setiap AI yang melanjutkan harus menambahkan catatan tanggal, perubahan status, file baru/diubah, keputusan, dan pekerjaan berikutnya di bagian ini atau membuat file handover baru.
+- Master Control Room membuat Master Prompt Prompt Factory B.
+- Prompt Factory B membuat enam prompt spesialis workstream 07–12.
+- Hasil diperiksa dan diaudit Master Control Room.
+- Project Owner memberikan persetujuan.
+
+Tahap 3 — Pembangunan Dokumen Spesialis
+
+Setelah seluruh 12 prompt tersedia dan disetujui, masing-masing workstream mulai menghasilkan SOP, template, checklist, dan contoh yang relevan.
+
+Tahap 4 — Pilot Project
+
+Sistem diuji pada satu proyek nyata dengan risiko rendah.
+
+Tahap 5 — Audit dan Rilis
+
+Seluruh dokumentasi, keamanan, backup, handover, dan proses kerja diperiksa sebelum sistem dirilis sebagai standar operasional.
+
+10. Aturan Handover Antar-AI
+
+Setiap AI yang mengakhiri pekerjaan harus memberikan:
+
+- Tujuan pekerjaan.
+- Status terakhir.
+- File yang dibuat atau diubah.
+- Path file.
+- Keputusan yang telah disetujui.
+- Hal yang belum selesai.
+- Risiko dan dependensi.
+- Bukti pemeriksaan.
+- Langkah berikutnya.
+
+AI penerima wajib memeriksa repository terbaru sebelum melanjutkan.
+
+11. Instruksi Pembuka untuk AI di Akun Lain
+
+Saya sedang melanjutkan proyek MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM.
+
+Bertindak sebagai mentor, system architect, dan Master Project Manager sesuai tugas yang diberikan.
+
+Repository sumber kebenaran:
+https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM
+
+Baca dokumen fondasi dan handover terbaru terlebih dahulu. Jangan mengulang pekerjaan yang sudah selesai.
+
+Saya menggunakan HP Android sebagai perangkat utama. Utamakan metode browser dan aplikasi mobile. Jangan mewajibkan komputer, terminal lokal, atau Python jika tidak benar-benar diperlukan.
+
+Periksa roadmap dan status repository sebelum memulai tugas baru.
+
+Jangan membuat file duplikat. Jangan mengklaim upload, pengujian, atau persetujuan tanpa bukti.
+
+12. Catatan Perubahan Handover
+
+Tanggal| Perubahan
+2026-12-26| Handover awal disiapkan.
+2026-12-27| Status Prompt Factory A diperbarui setelah revisi dan audit Master Control Room.
+2026-12-27| Status Prompt Factory B ditetapkan siap dimulai setelah persetujuan dan sinkronisasi tahap A.
+2026-12-27| Roadmap dan prosedur kelanjutan proyek diperbarui.
+
+---
+
+AKHIR DOKUMEN HANDOVER
+
+Dokumen ini wajib diperiksa dan diperbarui setiap kali terjadi perubahan fase penting, perpindahan AI, atau perubahan keputusan proyek.
