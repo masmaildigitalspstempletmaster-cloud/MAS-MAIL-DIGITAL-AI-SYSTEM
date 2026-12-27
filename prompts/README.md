@@ -1,12 +1,21 @@
-# MAS MAIL DIGITAL — PROMPT FACTORY A
+# MAS MAIL DIGITAL — PROMPT DIRECTORY (PROMPT FACTORY A & B)
 
-> **Status: PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**  
-> Package version: **1.1** | Revision date: **2026-12-27**
+> **Ringkasan Status Paket (Sinkron dengan `docs/04-ROADMAP-AND-STATUS.md` & `handover/PROJECT-HANDOVER-2026-12-26.md`, diperbarui 2026-12-27):**
+> - **Prompt Factory A (Workstreams 01–06):** **LULUS AUDIT SUBSTANSI MASTER CONTROL ROOM — LAYAK DISETUJUI** *(Menunggu persetujuan final Project Owner; header asli file 01–06 masih tertulis PROPOSED sampai persetujuan dicatat).*
+> - **Prompt Factory B (Workstreams 07–12):** **PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW** *(Baru dibuat; belum diunggah ke GitHub dan belum diaudit MCR).*
+
+---
+
+# PART I — MAS MAIL DIGITAL — PROMPT FACTORY A (WORKSTREAMS 01–06)
+
+> *Original English documentation of Prompt Factory A is preserved below.*  
+> **Header note in existing files (v1.1, 2026-12-27):** `PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW`  
+> **Latest roadmap/handover status (2026-12-27):** **LULUS AUDIT MASTER CONTROL ROOM — LAYAK DISETUJUI (MENUNGGU PERSETUJUAN FINAL PROJECT OWNER)**
 
 ## 1. Function and boundary
 Prompt Factory A creates and maintains six reusable specialist prompts for Workstreams 01–06. It designs prompts; it does **not** execute those workstreams, implement application code, or grant final approval.
 
-## 2. Specialist prompt directory
+## 2. Specialist prompt directory (Workstreams 01–06)
 1. [01 — Project Intake & Planning](01-PROJECT-INTAKE-AND-PLANNING-PROMPT.md) — brief, scope baseline, roadmap, milestones, risks, decisions.
 2. [02 — Requirement Analysis](02-REQUIREMENT-ANALYSIS-PROMPT.md) — FR/NFR, user stories, acceptance criteria, traceability, change control.
 3. [03 — System Architecture](03-SYSTEM-ARCHITECTURE-PROMPT.md) — system design, technology evaluation, conceptual data design, ADR, security by design.
@@ -29,7 +38,7 @@ Standard statuses:
 
 Specialists may set only DRAFT or PROPOSED. Reviewers/MCR may set REVIEWED or REVISION REQUIRED within authority. Never infer approval from silence or a successful self-check.
 
-## 4. Workstream responsibility boundaries
+## 4. Workstream responsibility boundaries (01–06)
 | Workstream | Owns | Does not own |
 |---|---|---|
 | 01 Project Intake & Planning | brief, scope, roadmap, milestones, priorities, risks, planning | detailed technical architecture or detailed technical requirements |
@@ -39,7 +48,7 @@ Specialists may set only DRAFT or PROPOSED. Reviewers/MCR may set REVIEWED or RE
 | 05 AI Team & Task Management | role definitions, RACI/DRI, task coordination, dependencies, tracking, AI handover | MCR control, final project approval, unilateral reassignment |
 | 06 Prompt Engineering | prompt standards, templates, lifecycle, tests, evaluation, versioning, portability | ownership of Prompt Factory A/B or unreviewed official prompt changes |
 
-## 5. Workstream relationships and usage order
+## 5. Workstream relationships and usage order (01–06)
 **Product dependency path:** 01 → 02 → 03 and 04. Workstream 04 uses validated user requirements and consults architecture constraints; bounded UX discovery/design may run in parallel when MCR confirms inputs and boundaries.
 
 **Cross-workstream support:**
@@ -47,7 +56,7 @@ Specialists may set only DRAFT or PROPOSED. Reviewers/MCR may set REVIEWED or RE
 - **06 is cross-cutting**. It can start when prompt use cases and quality expectations are known. It supports every workstream and does not need to wait for 04.
 - Parallel work is allowed when inputs and boundaries are clear: 05 alongside 01; bounded user discovery for 04 alongside 02; 03 architecture and 04 UX exploration once relevant requirements are stable enough. Record assumptions/dependencies; do not invent blockers.
 
-Recommended practical sequence:
+Recommended practical sequence (Stage A–B / Planning–Design):
 1. 01 creates project brief and proposed scope; Owner approves baseline.
 2. 05 establishes task ownership and coordination early.
 3. 02 creates and validates requirement baseline; Owner/authorized approver approves.
@@ -76,20 +85,99 @@ MCR checks scope, authority, consistency, evidence, traceability, acceptance cri
 - Update version/changelog when official prompts change; preserve Git history.
 - Do not modify foundation documents or Workstreams 07–12 as part of Prompt Factory A.
 
-## 9. Revision and status
+## 9. Revision and status (Prompt Factory A)
 Version 1.1 consolidates the audit requirements: authority hierarchy, standardized statuses, workstream boundaries, approval/change control, specialist-specific deliverables, and cross-cutting treatment of Workstreams 05 and 06.
-Current package status: **PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**. This package is not APPROVED until MCR/authorized Project Owner records that decision.
+Audit note from `docs/04-ROADMAP-AND-STATUS.md` & `handover/PROJECT-HANDOVER-2026-12-26.md` (2026-12-27): Master Control Room audit **PASSED (LAYAK DISETUJUI)**; final **Project Owner `APPROVED`** record is still pending.
 
-## 10. Master Control Room checklist
-- [ ] Six prompt files exist and open.
-- [ ] All six use the same 17-section core structure.
-- [ ] Authority hierarchy and status rules are consistent.
-- [ ] Workstream boundaries do not conflict.
-- [ ] README sequence and parallel-work guidance match the prompts.
-- [ ] Inputs, outputs, acceptance criteria, review, storage, security, and handover are actionable.
-- [ ] Android-first and cross-platform constraints are explicit.
-- [ ] GitHub contents and commit are verified.
-- [ ] MCR review and authorized approval are recorded.
+## 10. Master Control Room checklist (Prompt Factory A)
+- [x] Six prompt files (01–06) exist and open in repository.
+- [x] All six use the same 17-section core structure.
+- [x] Authority hierarchy and status rules are consistent.
+- [x] Workstream boundaries do not conflict.
+- [x] README sequence and parallel-work guidance match the prompts.
+- [x] Inputs, outputs, acceptance criteria, review, storage, security, and handover are actionable.
+- [x] Android-first and cross-platform constraints are explicit.
+- [x] GitHub contents verified on branch `main`.
+- [ ] Final Project Owner `APPROVED` record noted in repository.
 
-## 11. Source references
-Read and follow `README.md`, `AI-START-HERE.md`, `docs/00-OPERATING-CHARTER.md`, `docs/01-WORKFLOW-AND-CHAT-RULES.md`, `docs/02-REPOSITORY-STRUCTURE.md`, `docs/03-QUALITY-GATES-AND-HANDOVER.md`, `docs/04-ROADMAP-AND-STATUS.md`, `docs/05-TOOL-ECOSYSTEM.md`, and the latest file under `handover/`.
+---
+
+# BAGIAN II — MAS MAIL DIGITAL — PROMPT FACTORY B (WORKSTREAMS 07–12)
+
+> **Status paket: PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**  
+> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1) | Tanggal: **2026-12-27**  
+> Catatan status: Belum diaudit Master Control Room dan belum diunggah ke GitHub.
+
+## 11. Fungsi dan Batas Kewenangan Prompt Factory B
+Prompt Factory B merancang dan memelihara enam Master Prompt spesialis untuk **Workstream 07–12** dalam Bahasa Indonesia yang jelas dan profesional. Prompt Factory B **hanya membuat prompt**—tidak menjalankan pekerjaan spesialis Workstream 07–12, tidak mengubah kode/infrastruktur proyek, tidak mengubah dokumen fondasi, dan tidak memberikan persetujuan akhir.
+
+Hierarki kewenangan tetap tunggal dan seragam: **Project Owner → Master Control Room (MCR) → AI Specialist**.
+
+## 12. Direktori Prompt Spesialis (Workstreams 07–12)
+7. [07 — Documentation & Knowledge Management](07-DOCUMENTATION-AND-KNOWLEDGE-MANAGEMENT-PROMPT.md) — standar dokumentasi, struktur Knowledge Base, ADR/DCR, changelog, versioning, konteks lintas AI, handover.
+8. [08 — Development & Git Workflow](08-DEVELOPMENT-AND-GIT-WORKFLOW-PROMPT.md) — workflow kode, Git/GitHub, branching, commit convention, PR/code review, integrasi multi-AI Developer, anti-konflik, backup kode.
+9. [09 — Database & Backend](09-DATABASE-AND-BACKEND-PROMPT.md) — perencanaan database, skema & relasi, API design, auth/authz, keamanan DB, backup/restore, opsi Supabase atau Google Sheets/Apps Script sesuai kebutuhan.
+10. [10 — Testing & Quality Assurance](10-TESTING-AND-QA-PROMPT.md) — strategi uji, test plan/case, uji fungsional/integrasi/API/regresi/UAT, bug report, severity/priority, quality gates, bukti uji, release readiness.
+11. [11 — Security & Privacy Audit](11-SECURITY-AND-PRIVACY-AUDIT-PROMPT.md) — audit keamanan & privasi independen, akses/auth/authz, manajemen secrets, DB/API/repo/backup security, penilaian risiko, laporan temuan & remediasi.
+12. [12 — Deployment, Monitoring, Recovery & Maintenance](12-DEPLOYMENT-MONITORING-RECOVERY-AND-MAINTENANCE-PROMPT.md) — rencana rilis, opsi hosting (GitHub Pages/Google Sites/Hostinger/Vercel/Cloudflare), environment, monitoring, disaster recovery, restore test, rollback, maintenance.
+
+> **Catatan penempatan file:** Seluruh prompt Factory A dan B ditempatkan **datar langsung di dalam folder `prompts/`** sesuai struktur aktual repository saat ini. Ketidaksesuaian dengan usulan subfolder pada `docs/02-REPOSITORY-STRUCTURE.md` telah dicatat sebagai temuan untuk ditinjau MCR/Project Owner tanpa mengubah dokumen fondasi.
+
+## 13. Batas Tanggung Jawab Workstream 07–12
+| Workstream | Memiliki (Owns) | Tidak Memiliki (Does not own) |
+|---|---|---|
+| 07 Documentation & Knowledge Management | standar dokumentasi, struktur KB, versioning dokumen, glosarium, format keputusan & handover lintas AI | substansi teknis WS 03/08/09/10/11/12, RACI/DRI tim (WS 05), standar prompt (WS 06) |
+| 08 Development & Git Workflow | workflow pengembangan, Git/GitHub, branching, commit, PR/code review, integrasi multi-AI Dev, anti-konflik file | perubahan arsitektur (WS 03), desain UI (WS 04), lulus QA independen (WS 10), audit keamanan independen (WS 11) |
+| 09 Database & Backend | perencanaan DB, skema, relasi, API design, backend, auth/authz, backup & recovery data | perubahan requirement bisnis (WS 02), standar Git (WS 08), audit keamanan independen (WS 11), hosting/monitoring menyeluruh (WS 12) |
+| 10 Testing & QA | test strategy/plan/case, uji fungsional/integrasi/API/regresi/UAT, bug report, bukti uji, release readiness | mengubah kode produksi (WS 08), skema produksi (WS 09), konfigurasi server (WS 12), atau audit keamanan mendalam (WS 11) |
+| 11 Security & Privacy Audit | threat/risk review, audit baca-saja akses/secrets/DB/API/repo/backup/privasi, temuan `SEC-XXX`, verifikasi remediasi | mengubah kode/policy/server produksi secara langsung, uji fungsional/UAT (WS 10), keputusan *risk acceptance* akhir |
+| 12 Deployment, Monitoring, Recovery & Maintenance | rencana rilis, pilihan hosting, environment, monitoring, rollback, disaster recovery, restore test, maintenance | melewati gerbang WS 10 & WS 11 tanpa persetujuan Owner, menulis ulang fitur/skema inti (WS 08/09) |
+
+**Aturan independensi kunci:** Workstream **10 (QA)** dan **11 (Security)** memeriksa dan menguji hasil **Workstream 08, 09, dan 12** secara objektif tanpa mengambil alih pelaksanaan teknisnya.
+
+## 14. Peta Hubungan & Urutan Penggunaan Lengkap (Workstream 01–12)
+**Jalur produk utama (berurutan dengan ruang paralel terkendali):**
+- `01 Intake & Planning` → `02 Requirement Analysis` → `03 System Architecture` & `04 UI/UX Design` → `08 Development & Git` & `09 Database & Backend` → `10 Testing & QA` & `11 Security & Privacy Audit` → `12 Deployment, Monitoring, Recovery & Maintenance`.
+
+**Jalur pendukung lintas workstream (berjalan paralel sejak awal):**
+- **05 AI Team & Task Management** — aktif sejak awal proyek untuk peran, DRI, dependensi, anti-konflik, dan handover.
+- **06 Prompt Engineering** — lintas fungsi untuk standar, pengujian, versi, dan portabilitas prompt di semua workstream.
+- **07 Documentation & Knowledge Management** — lintas fungsi untuk standar dokumentasi, indeks Knowledge Base, keputusan/perubahan, dan paket handover seluruh workstream (01–12).
+
+**Urutan praktis penggunaan prompt 01–12:**
+1. Pastikan seluruh prompt yang akan dipakai sudah **diperiksa Master Control Room** dan **disetujui Project Owner** (jangan langsung menggunakan prompt berstatus `DRAFT` atau `PROPOSED` sebagai standar resmi tanpa persetujuan).
+2. Mulai dari **01**, didampingi sejak awal oleh **05** (tata kelola tugas) dan **07** (standar dokumentasi/Knowledge Base).
+3. Jalankan **02** untuk mengunci kebutuhan dan acceptance criteria yang dapat diuji.
+4. Jalankan **03** dan **04** secara terkoordinasi; gunakan **06** kapan saja dibutuhkan untuk standarisasi/evaluasi prompt lintas AI.
+5. Terapkan **08** (workflow Git & anti-konflik) dan **09** (database/backend jika proyek membutuhkan persistensi data).
+6. Lakukan pemeriksaan independen oleh **10** (Testing & QA) dan **11** (Security & Privacy Audit) terhadap hasil **08**, **09**, serta rencana rilis **12**.
+7. Jalankan **12** setelah gerbang QA, Security, dan persetujuan *Go/No-Go* Project Owner terpenuhi, lalu perbarui dokumentasi operasional bersama **07**.
+
+## 15. Keselarasan Format Prompt Factory A (v1.1) vs B (v1.1-B)
+Prompt Factory B menggunakan **20 bagian wajib berbahasa Indonesia** yang mencakup penuh seluruh **17 bagian inti Prompt Factory A v1.1**, ditambah 3 bagian eksplisit untuk kebutuhan operasional:
+- **Tools yang dapat digunakan sesuai kebutuhan** (Bagian 10)
+- **Ketentuan Android-first** (Bagian 11)
+- **Prosedur revisi** (Bagian 15)
+- Serta penegasan mandiri **Larangan klaim selesai tanpa bukti** (Bagian 20).
+
+## 16. Cara Menggunakan Prompt 07–12 (Android-First)
+1. Buka file prompt yang dibutuhkan di GitHub (aplikasi Android atau browser), salin isi lengkapnya.
+2. Tempel ke percakapan AI baru (ChatGPT, Gemini, Claude, dll.) bersama input spesifik proyek dan tautan/path dokumen yang telah disetujui.
+3. Jangan pernah menempelkan API key, password, token, atau data pribadi nyata.
+4. Tugaskan satu deliverable dan satu pemilik (DRI); hindari dua AI mengedit file yang sama secara bersamaan.
+5. Minta laporan akhir berisi path file, hasil Quality Gates, bukti pemeriksaan, dan catatan handover.
+6. Serahkan hasil spesialis kepada **Master Control Room** untuk ditinjau sebelum dinyatakan disetujui.
+
+## 17. Checklist Review Master Control Room (Prompt Factory B)
+- [ ] Enam file prompt (07–12) tersedia dan terbuka normal di folder `prompts/`.
+- [ ] Setiap prompt memuat seluruh 20 bagian wajib dalam Bahasa Indonesia profesional.
+- [ ] Hierarki kewenangan (`Project Owner → MCR → AI Specialist`) dan status resmi konsisten dengan Prompt Factory A.
+- [ ] Batas kewenangan jelas; WS 10 & 11 memeriksa WS 08, 09, dan 12 tanpa mengambil alih implementasi.
+- [ ] Tidak memaksakan satu vendor database/hosting; pilihan mengikuti kebutuhan proyek.
+- [ ] Bebas rahasia/kredensial dan memakai placeholder aman.
+- [ ] Panduan ramah HP Android dan portabel lintas platform AI.
+- [ ] Isi dan commit di GitHub diverifikasi setelah unggah manual.
+- [ ] Review MCR dan persetujuan final Project Owner dicatat resmi.
+
+## 18. Source References
+Read and follow: `README.md`, `AI-START-HERE.md`, `PROJECT-QUALITY-CHECKLIST.md`, `docs/00-OPERATING-CHARTER.md`, `docs/01-WORKFLOW-AND-CHAT-RULES.md`, `docs/02-REPOSITORY-STRUCTURE.md`, `docs/03-QUALITY-GATES-AND-HANDOVER.md`, `docs/04-ROADMAP-AND-STATUS.md`, `docs/05-TOOL-ECOSYSTEM.md`, `templates/AI-TASK-TEMPLATE.md`, `templates/DECISION-LOG-TEMPLATE.md`, `templates/PROJECT-INTAKE-TEMPLATE.md`, and the latest file under `handover/` (`handover/PROJECT-HANDOVER-2026-12-26.md`).
