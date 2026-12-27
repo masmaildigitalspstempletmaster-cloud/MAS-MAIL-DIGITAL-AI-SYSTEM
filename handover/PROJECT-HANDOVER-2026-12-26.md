@@ -3,220 +3,130 @@ PROJECT HANDOVER
 MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM
 
 Dokumen: PROJECT-HANDOVER-2026-12-26.md
-Tanggal pembaruan: 2026-12-27
-Status: FOUNDATION ESTABLISHED — PROMPT FACTORY A & B SUBSTANTIVE REVIEWS PASSED — OWNER APPROVAL PENDING
+Diperbarui: 2026-12-27
+Status: FOUNDATION ESTABLISHED — PROMPT FACTORY A & B APPROVED — SPECIALIST WORKSTREAMS NOT STARTED
 
----
+1. Tujuan
 
-1. TUJUAN DOKUMEN
+Panduan serah terima resmi bagi AI atau manusia yang melanjutkan proyek MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM.
 
-Dokumen ini menjadi panduan serah terima resmi bagi AI atau manusia yang melanjutkan proyek MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM.
+Repository GitHub adalah sumber kebenaran. AI penerima wajib memeriksa isi terkini sebelum bekerja dan tidak hanya mengandalkan ringkasan percakapan.
 
-Tujuannya:
+2. Tujuan Sistem
 
-- Mempertahankan konteks proyek ketika berpindah percakapan atau platform AI.
-- Mencegah pekerjaan yang sudah selesai dibuat ulang.
-- Menunjukkan kondisi repository terbaru.
-- Menjelaskan pekerjaan yang masih terbuka.
-- Menjaga konsistensi keputusan dan dokumentasi.
-- Memberikan instruksi konkret untuk melanjutkan pekerjaan.
+Membangun sistem kerja profesional dan berulang untuk mengelola proyek software dengan beberapa AI.
 
-Repository adalah sumber kebenaran utama. Ringkasan percakapan tidak menggantikan pemeriksaan file terbaru.
+Cakupan:
 
-2. IDENTITAS DAN TUJUAN PROYEK
+- Project planning.
+- Requirement analysis.
+- System architecture.
+- UI/UX design.
+- AI team management.
+- Prompt engineering.
+- Documentation.
+- Development dan Git.
+- Database dan backend.
+- Testing dan QA.
+- Security audit.
+- Deployment.
+- Backup dan recovery.
+- Maintenance.
+- Perpindahan AI.
 
-Nama: MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM
-
-Tujuan utama:
-
-Membangun sistem kerja profesional yang dapat digunakan berulang kali untuk mengelola berbagai proyek software dengan bantuan beberapa AI.
-
-Sistem harus memungkinkan Project Owner:
-
-1. Merencanakan dan mengelola proyek software.
-2. Menggunakan beberapa AI dengan pembagian tugas jelas.
-3. Mengatur kolaborasi AI Architect, Developer, Tester, dan Auditor.
-4. Membuat dokumentasi terstruktur.
-5. Mengelola kode melalui GitHub dan version control.
-6. Mengelola database dan backend.
-7. Melakukan testing, audit, dan deployment.
-8. Memindahkan pekerjaan antar-AI tanpa kehilangan konteks.
-9. Memiliki backup dan prosedur pemulihan.
-10. Tidak bergantung pada kuota satu platform AI.
-
-Prinsip utama:
+Prinsip:
 
 - Dokumentasi sebagai sumber kebenaran.
-- GitHub sebagai pusat dokumen, prompt, kode, dan riwayat perubahan.
-- Pembagian tugas dan tanggung jawab AI yang jelas.
-- Testing dan security audit.
-- Backup dan recovery.
-- Prosedur pergantian AI dan handover.
-- Android-first dan penggunaan browser/mobile.
-- Teknologi dipilih berdasarkan kebutuhan proyek, bukan dipaksakan.
+- GitHub untuk versi dan riwayat.
+- Peran dan DRI jelas.
+- Pengujian dan audit independen.
+- Backup yang dapat dipulihkan.
+- Android-first.
+- Teknologi dipilih sesuai kebutuhan.
 
-3. KONDISI PENGGUNA DAN BATASAN OPERASIONAL
+3. Batasan Operasional
 
 Project Owner menggunakan HP Android sebagai perangkat utama.
 
-Karena itu, setiap instruksi harus:
+Utamakan browser dan aplikasi mobile, langkah yang jelas, serta copy-paste Markdown.
 
-- Bisa dilakukan melalui aplikasi atau browser Android jika memungkinkan.
-- Menyebutkan langkah dan nama menu secara jelas.
-- Menghindari kewajiban menggunakan komputer.
-- Tidak mewajibkan terminal lokal atau Python tanpa alasan kuat.
-- Menyediakan alternatif mobile untuk pekerjaan teknis.
-- Mengutamakan proses copy-paste Markdown untuk pengelolaan dokumentasi GitHub.
+Jangan mewajibkan komputer, terminal lokal, atau Python tanpa alasan kuat.
 
-Project Owner mengutamakan hasil praktis, sistem yang dapat digunakan kembali, dan dokumentasi permanen.
+Jangan meminta atau menyimpan secret.
 
-4. REPOSITORY RESMI
-
-Repository:
+4. Repository Resmi
 
 https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM
 
-Nama repository:
+Repository sebelumnya diperiksa sebagai repository publik.
 
-"MAS-MAIL-DIGITAL-AI-SYSTEM"
+Jangan menyimpan password, API key, token, private key, data pribadi/pelanggan, atau rahasia bisnis.
 
-Repository merupakan sumber kebenaran untuk:
+5. Struktur dan Keputusan Repository
 
-- Dokumentasi fondasi.
-- Prompt spesialis.
-- Template.
-- Checklist.
-- Handover.
-- Roadmap.
-- Kode dan riwayat perubahan apabila digunakan dalam proyek.
+Dokumen struktur resmi:
 
-Catatan keamanan: Repository saat ini bersifat publik. Jangan menyimpan password, API key, token, private key, data pribadi, atau rahasia bisnis di dalamnya.
+"docs/02-REPOSITORY-STRUCTURE.md"
 
-5. STRUKTUR REPOSITORY DAN DOKUMENTASI
+Keputusan MCR: seluruh prompt spesialis 01–12 tetap langsung di folder "prompts/" bersama "prompts/README.md".
 
-Dokumen utama yang sudah tersedia:
+Tidak dibuat subfolder Factory A/B atau specialist.
 
-/
-├── README.md
-├── AI-START-HERE.md
-├── docs/
-│   ├── 00-OPERATING-CHARTER.md
-│   ├── 01-WORKFLOW-AND-CHAT-RULES.md
-│   ├── 02-REPOSITORY-STRUCTURE.md
-│   ├── 03-QUALITY-GATES-AND-HANDOVER.md
-│   ├── 04-ROADMAP-AND-STATUS.md
-│   └── 05-TOOL-ECOSYSTEM.md
-├── prompts/
-│   ├── README.md
-│   ├── 01-PROJECT-INTAKE-AND-PLANNING-PROMPT.md
-│   ├── 02-REQUIREMENT-ANALYSIS-PROMPT.md
-│   ├── 03-SYSTEM-ARCHITECTURE-PROMPT.md
-│   ├── 04-UI-UX-DESIGN-PROMPT.md
-│   ├── 05-AI-TEAM-AND-TASK-MANAGEMENT-PROMPT.md
-│   ├── 06-PROMPT-ENGINEERING-PROMPT.md
-│   ├── 07-DOCUMENTATION-AND-KNOWLEDGE-MANAGEMENT-PROMPT.md
-│   ├── 08-DEVELOPMENT-AND-GIT-WORKFLOW-PROMPT.md
-│   ├── 09-DATABASE-AND-BACKEND-PROMPT.md
-│   ├── 10-TESTING-AND-QA-PROMPT.md
-│   ├── 11-SECURITY-AND-PRIVACY-AUDIT-PROMPT.md
-│   └── 12-DEPLOYMENT-MONITORING-RECOVERY-AND-MAINTENANCE-PROMPT.md
-├── templates/
-├── checklists/
-└── handover/
-    └── PROJECT-HANDOVER-2026-12-26.md
+Alasan:
 
-Struktur di atas menggambarkan lokasi file inti dan prompt yang telah diperiksa. Periksa repository langsung sebelum mengasumsikan seluruh folder atau file opsional sudah tersedia.
+- Path dan tautan relatif sudah digunakan.
+- Pemindahan tidak memberi manfaat mendesak.
+- Menghindari risiko tautan rusak.
+- Struktur datar lebih mudah dikelola melalui Android.
 
-Isu struktur repository:
+Folder lainnya:
 
-"docs/02-REPOSITORY-STRUCTURE.md" masih mengusulkan subfolder:
+- "docs/": fondasi, SOP sistem, keputusan, roadmap.
+- "templates/": template kosong.
+- "checklists/": checklist operasional.
+- "examples/": contoh aman.
+- "handover/": serah terima dan konteks lintas AI.
 
-- "prompts/prompt-factory-a/"
-- "prompts/prompt-factory-b/"
-- "prompts/specialist/"
+Periksa GitHub sebelum mengasumsikan folder opsional sudah berisi file.
 
-Namun, seluruh prompt 01–12 saat ini berada langsung di folder "prompts/".
+6. Hierarki Kewenangan
 
-Perbedaan ini belum diputuskan. Jangan memindahkan file atau mengubah struktur tanpa keputusan Master Control Room/Project Owner.
-
-6. HIERARKI DAN PEMBAGIAN PERAN
-
-Hierarki resmi:
-
-PROJECT OWNER → MASTER CONTROL ROOM → AI SPECIALISTS
+PROJECT OWNER → MASTER CONTROL ROOM (MCR) → AI SPECIALISTS
 
 Project Owner
 
-Memegang keputusan final:
+Menetapkan tujuan, prioritas, persetujuan final, biaya, akses, dan keputusan Go/No-Go.
 
-- Tujuan dan prioritas.
-- Persetujuan dokumen dan standar.
-- Keputusan teknologi dan biaya.
-- Akses akun dan keamanan.
-- Persetujuan tindakan berisiko.
-- Go/No-Go deployment.
+Master Control Room
 
-Master Control Room (MCR)
-
-Bertanggung jawab:
-
-- Menjaga roadmap dan status.
-- Mengatur urutan pekerjaan.
-- Memeriksa hasil AI spesialis.
-- Menjaga konsistensi dokumentasi.
-- Mengidentifikasi konflik dan duplikasi.
-- Menentukan kesiapan tahap berikutnya.
-- Memberikan rekomendasi persetujuan kepada Project Owner.
-
-Prompt Factory A
-
-Membuat enam prompt spesialis Workstream 01–06.
-
-Prompt Factory A tidak menjalankan pekerjaan spesialis dan tidak memberikan persetujuan final.
-
-Prompt Factory B
-
-Membuat enam prompt spesialis Workstream 07–12.
-
-Prompt Factory B tidak menjalankan pekerjaan spesialis dan tidak memberikan persetujuan final.
+Mengatur roadmap, koordinasi, dependensi, pemeriksaan, konsistensi, dan rekomendasi.
 
 AI Specialists
 
-Menjalankan pekerjaan berdasarkan prompt yang telah diperiksa dan disetujui.
+Mengerjakan deliverable dengan DRI jelas, bukti, dan handover. Tidak menyetujui pekerjaannya sendiri.
 
-Masing-masing spesialis harus menghasilkan deliverable, bukti pemeriksaan, dan handover.
+Prompt Factory A dan B
 
-7. STATUS PROMPT FACTORY A
+- Factory A membuat prompt Workstream 01–06.
+- Factory B membuat prompt Workstream 07–12.
 
-Workstream 01–06
+Keduanya tidak menjalankan pekerjaan spesialis.
 
-Pekerjaan| Status
-Enam prompt spesialis dibuat| SELESAI
-Revisi Prompt Factory A| SELESAI
-README Prompt Factory A| SELESAI
-Audit substansi MCR| LULUS
-Pemeriksaan file GitHub| SELESAI
-Persetujuan final Project Owner| MENUNGGU
+7. Prompt Factory A — Persetujuan Final
 
-Hasil pemeriksaan MCR pada 2026-12-27:
+Enam prompt Workstream 01–06 telah dibuat, direvisi, diperiksa MCR, dan lulus audit substansi pada 2026-12-27.
 
-Enam prompt dan README Prompt Factory A telah diperiksa. Hasil audit substansi dinyatakan lulus dan layak disetujui.
+Status Project Owner: APPROVED — 2026-12-27.
 
-Namun:
+Pencatatan dibuat berdasarkan instruksi eksplisit Project Owner di percakapan Master Control Room pada 2026-12-27 untuk menyelesaikan dan mencatat persetujuan final paket A dan B.
 
-- Persetujuan final Project Owner belum tercatat sebagai "APPROVED".
-- Header enam prompt A masih perlu disinkronkan setelah keputusan final.
-- Jangan mengubah header sebelum persetujuan diberikan.
+Persetujuan berlaku untuk paket prompt yang diaudit. Ini bukan pernyataan bahwa pelaksanaan WS 01–06 telah dimulai atau selesai.
 
-Status resmi: LULUS AUDIT SUBSTANSI MCR — MENUNGGU PERSETUJUAN FINAL PROJECT OWNER.
+8. Prompt Factory B — Persetujuan Final
 
-8. STATUS PROMPT FACTORY B
+Enam prompt Workstream 07–12 dibuat menggunakan AI berbeda, diunggah, diperiksa MCR, dan lulus review substansi pada 2026-12-27.
 
-Workstream 07–12
-
-Prompt Factory B dikerjakan menggunakan Google Gemini sebagai AI berbeda dari Master Control Room.
-
-Enam prompt yang dibuat:
+Daftar file:
 
 1. "prompts/07-DOCUMENTATION-AND-KNOWLEDGE-MANAGEMENT-PROMPT.md"
 2. "prompts/08-DEVELOPMENT-AND-GIT-WORKFLOW-PROMPT.md"
@@ -225,38 +135,15 @@ Enam prompt yang dibuat:
 5. "prompts/11-SECURITY-AND-PRIVACY-AUDIT-PROMPT.md"
 6. "prompts/12-DEPLOYMENT-MONITORING-RECOVERY-AND-MAINTENANCE-PROMPT.md"
 
-README:
+Status Project Owner: APPROVED — 2026-12-27.
 
-"prompts/README.md"
+Pencatatan dibuat berdasarkan instruksi eksplisit Project Owner pada percakapan MCR untuk menyelesaikan dan mencatat persetujuan final kedua paket.
 
-Hasil audit Master Control Room
+Ini bukan pernyataan bahwa pelaksanaan WS 07–12 telah dimulai.
 
-Tanggal audit: 2026-12-27.
+9. Status Seluruh Workstream
 
-- Enam file prompt berhasil dibaca dari GitHub.
-- README berhasil diperiksa.
-- Struktur 20 bagian diperiksa.
-- Hierarki kewenangan konsisten.
-- Batas tanggung jawab antar-workstream memadai.
-- Independensi Workstream 10 dan 11 terjaga.
-- Pemilihan teknologi tidak dipaksakan.
-- Android-first dan portabilitas lintas AI memadai.
-- Aturan keamanan dan larangan menyimpan secret di repository diperiksa.
-
-Hasil: Enam prompt lulus review substansi Master Control Room.
-
-Temuan administratif:
-
-1. README perlu memperbarui status Prompt Factory B setelah upload dan audit.
-2. Penjelasan keselarasan standar 20 bagian perlu diperjelas.
-3. Roadmap dan handover perlu disinkronkan.
-4. Perbedaan struktur folder dengan "docs/02-REPOSITORY-STRUCTURE.md" masih menunggu keputusan.
-
-Status resmi: LULUS REVIEW SUBSTANSI MCR — MENUNGGU PERSETUJUAN FINAL PROJECT OWNER DAN SINKRONISASI DOKUMENTASI.
-
-9. STATUS KESELURUHAN WORKSTREAM
-
-No.| Workstream| Status
+WS| Bidang| Status
 01| Project Intake & Planning| BELUM DIMULAI
 02| Requirement Analysis| BELUM DIMULAI
 03| System Architecture| BELUM DIMULAI
@@ -270,149 +157,107 @@ No.| Workstream| Status
 11| Security & Privacy Audit| BELUM DIMULAI
 12| Deployment, Monitoring, Recovery & Maintenance| BELUM DIMULAI
 
-Penting: Prompt spesialis sudah dibuat, tetapi SOP, template, checklist, dan dokumen operasional masing-masing workstream belum dikerjakan.
+Prompt telah disetujui, tetapi SOP, template, checklist, contoh, dan dokumen operasional spesialis belum dibangun.
 
-10. ISU TERBUKA
+10. Backup dan Recovery — BELUM DIVERIFIKASI
+
+Pencarian Dropbox yang terhubung tidak menemukan backup repository yang dapat diidentifikasi.
+
+Tidak ada lokasi Google Drive yang terverifikasi dalam pemeriksaan ini.
+
+Karena itu, backup kedua berstatus BELUM DIVERIFIKASI. Ini bukan bukti bahwa backup tidak ada di layanan lain.
+
+Untuk menutup item ini:
+
+1. Project Owner memberikan lokasi/link penyimpanan terpisah atau membuat arsip repository.
+2. Pastikan arsip mencakup dokumen penting dan struktur folder.
+3. Catat lokasi, tanggal, cakupan, dan commit sumber.
+4. Uji pemulihan dengan membuka atau mengekstrak salinan ke lokasi uji.
+5. Catat hasil dan bukti tanpa membagikan data sensitif.
+
+11. Isu Terbuka dan Langkah Berikutnya
 
 ID| Isu| Status
-OPEN-01| Persetujuan final Prompt Factory A oleh Project Owner| MENUNGGU
-OPEN-02| Persetujuan final Prompt Factory B oleh Project Owner| MENUNGGU
-OPEN-03| Penyelarasan struktur folder "prompts/" dengan "docs/02"| MENUNGGU KEPUTUSAN
-OPEN-04| Sinkronisasi header enam prompt A setelah persetujuan| MENUNGGU
-OPEN-05| Verifikasi backup kedua di penyimpanan terpisah| BELUM DIVERIFIKASI
-OPEN-06| Sinkronisasi README, roadmap, dan handover setelah audit B| MENUNGGU UPLOAD REVISI
+OPEN-01| Persetujuan Prompt Factory A| SELESAI — APPROVED
+OPEN-02| Persetujuan Prompt Factory B| SELESAI — APPROVED
+OPEN-03| Struktur prompts/ dan sinkronisasi docs/02| SELESAI — PENEMPATAN DATAR
+OPEN-04| Konsistensi header status prompt A/B| PERLU VERIFIKASI
+OPEN-05| Backup kedua dan uji restore| BELUM DIVERIFIKASI
+OPEN-06| Verifikasi sinkronisasi dokumen di GitHub| BERJALAN
 
-Jangan menyatakan isu terbuka selesai tanpa bukti.
+Urutan berikutnya:
 
-11. EKOSISTEM TOOLS
+1. Unggah dan verifikasi dokumen yang diperbarui.
+2. Periksa header prompt 01–12; revisi hanya bila status tidak konsisten.
+3. Selesaikan backup kedua dan uji restore.
+4. Setelah backup dan fondasi terkendali, mulai WS 07 dengan satu deliverable pertama yang ditetapkan MCR.
+5. Lanjutkan workstream lain sesuai dependensi dan quality gates.
 
-Alat yang dapat digunakan sesuai kebutuhan proyek:
-
-Kebutuhan| Tools
-AI| ChatGPT, Gemini, Claude
-Repository| GitHub
-Backup| Google Drive
-Backend/database| Supabase, Google Sheets, Google Apps Script
-Hosting| GitHub Pages, Google Sites, Hostinger, Vercel, Cloudflare
-Email| Brevo
-Analytics| Google Analytics
-Desain| Figma
-Diagram| diagrams.net
-API testing| Postman
-Monitoring| Sentry
-Password management| Bitwarden
-
-Tidak semua alat wajib digunakan pada setiap proyek.
-
-Pemilihan alat harus mempertimbangkan kebutuhan, biaya, keamanan, kemampuan mobile, dan risiko ketergantungan vendor.
-
-12. ATURAN KERJA WAJIB UNTUK AI BERIKUTNYA
+12. Instruksi Wajib bagi AI Penerima
 
 Sebelum bekerja:
 
-1. Baca "README.md".
-2. Baca "AI-START-HERE.md".
-3. Baca dokumen fondasi "docs/00" sampai "docs/05".
-4. Baca "prompts/README.md".
-5. Baca dokumen handover terbaru.
-6. Baca roadmap terbaru.
-7. Periksa repository dan file yang sudah tersedia.
-8. Identifikasi status, dependensi, serta pekerjaan yang belum selesai.
+1. Baca "README.md" dan "AI-START-HERE.md".
+2. Baca "docs/00" sampai "docs/05".
+3. Baca "prompts/README.md" dan prompt workstream terkait.
+4. Baca roadmap dan handover terbaru.
+5. Periksa repository dan pekerjaan terbuka.
 
 Selama bekerja:
 
-- Jangan mengulang pekerjaan yang sudah selesai.
-- Jangan membuat file duplikat.
-- Jangan mengubah dokumen fondasi tanpa izin.
-- Jangan mengambil alih tanggung jawab workstream lain.
-- Jangan menyatakan pekerjaan selesai tanpa bukti.
-- Jangan menyatakan audit substansi sebagai persetujuan final.
-- Jangan mengklaim upload jika hanya menyiapkan teks.
-- Utamakan instruksi praktis yang dapat dilakukan melalui Android.
-- Jangan menyimpan rahasia atau data pribadi di repository publik.
+- Jangan mengulang atau menduplikasi pekerjaan.
+- Jangan mengubah fondasi tanpa alasan dan persetujuan.
+- Jangan mengambil alih wewenang Owner/MCR.
+- Jangan mengklaim upload, pengujian, backup, restore, atau persetujuan tanpa bukti.
+- Jangan menyimpan secret di repository publik.
+- Utamakan Android-first dan nyatakan keterbatasan akses secara jujur.
+- Satu deliverable, satu DRI.
+- Hindari dua AI mengedit file yang sama secara bersamaan.
 
-Jika AI tidak dapat membaca repository, minta Project Owner memberikan file yang diperlukan dan nyatakan keterbatasan tersebut secara jujur.
+13. Ekosistem Tools
 
-13. TAHAPAN SELANJUTNYA
+Pilih sesuai kebutuhan proyek:
 
-Tahap 1 — Sinkronisasi dan Persetujuan Prompt Factory
+- AI: ChatGPT, Gemini, Claude.
+- Repository: GitHub.
+- Backup: Google Drive atau Dropbox.
+- Backend: Supabase, Google Sheets, Google Apps Script.
+- Hosting: GitHub Pages, Google Sites, Hostinger, Vercel, Cloudflare.
+- Email: Brevo.
+- Analytics: Google Analytics.
+- Desain: Figma.
+- Diagram: diagrams.net.
+- API testing: Postman.
+- Monitoring: Sentry.
+- Password management: Bitwarden.
 
-- Periksa README terbaru.
-- Periksa roadmap terbaru.
-- Periksa handover terbaru.
-- Project Owner menetapkan persetujuan final Prompt Factory A.
-- Project Owner menetapkan persetujuan final Prompt Factory B.
-- Catat keputusan resmi di repository.
-- Sinkronkan header prompt A jika telah disetujui.
+Tidak semua tools wajib dipakai setiap proyek.
 
-Tahap 2 — Penyelesaian Struktur Repository dan Backup
+14. Instruksi Pembuka untuk AI Akun Lain
 
-- Tentukan struktur final folder prompts.
-- Selaraskan "docs/02-REPOSITORY-STRUCTURE.md".
-- Verifikasi backup kedua di Google Drive atau penyimpanan terpisah.
-- Dokumentasikan lokasi, tanggal, cakupan, dan hasil uji pemulihan.
-
-Tahap 3 — Pembangunan Dokumen Spesialis
-
-Setelah persetujuan dan fondasi status selesai:
-
-- Gunakan prompt spesialis yang sudah disetujui.
-- Bangun SOP, template, checklist, dan contoh.
-- Kerjakan secara bertahap sesuai dependensi.
-- Periksa setiap deliverable sebelum melanjutkan.
-
-Tahap 4 — Pilot Project
-
-- Pilih satu proyek nyata dengan risiko terkendali.
-- Terapkan sistem.
-- Evaluasi kolaborasi AI.
-- Uji handover, dokumentasi, dan version control.
-- Catat kekurangan dan lakukan perbaikan.
-
-Tahap 5 — Audit dan Rilis
-
-- Audit kelengkapan 12 workstream.
-- Audit dokumentasi dan konsistensi.
-- Audit keamanan.
-- Verifikasi backup dan recovery.
-- Uji prosedur pergantian AI.
-- Persiapkan standar operasional final.
-
-14. INSTRUKSI PEMBUKA UNTUK AI DI AKUN LAIN
-
-Gunakan instruksi berikut saat memulai percakapan baru:
-
-Saya sedang melanjutkan proyek MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM.
+Saya melanjutkan MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM.
 
 Repository sumber kebenaran:
 
 https://github.com/masmaildigitalspstempletmaster-cloud/MAS-MAIL-DIGITAL-AI-SYSTEM
 
-Bertindaklah sebagai AI sesuai peran yang diberikan.
+Baca dokumen fondasi, roadmap, prompt directory, dan handover terbaru.
 
-Sebelum bekerja, baca dokumentasi fondasi, roadmap, prompt directory, dan handover terbaru di repository.
+Periksa repository sebelum bertindak. Laporkan status dan dependensi. Jangan mengulang pekerjaan yang sudah selesai.
 
-Periksa file yang sudah tersedia dan jangan mengulang pekerjaan yang selesai.
+Saya menggunakan HP Android; utamakan browser dan aplikasi mobile.
 
-Saya menggunakan HP Android sebagai perangkat utama. Utamakan metode browser dan aplikasi mobile. Jangan mewajibkan komputer, terminal lokal, atau Python jika tidak benar-benar diperlukan.
+Jangan mengklaim tindakan tanpa bukti. Mulai hanya dari tugas yang ditetapkan MCR.
 
-Jangan membuat file duplikat. Jangan mengubah dokumen fondasi tanpa izin. Jangan mengklaim upload, pengujian, atau persetujuan tanpa bukti.
-
-Laporkan temuan awal, status, dependensi, dan satu langkah kerja paling tepat sebelum memulai tugas baru.
-
-15. CATATAN PERUBAHAN HANDOVER
+15. Riwayat Perubahan
 
 Tanggal| Perubahan
 2026-12-26| Handover awal disiapkan.
-2026-12-27| Status Prompt Factory A diperbarui setelah revisi dan audit Master Control Room.
-2026-12-27| Roadmap dan prosedur kelanjutan proyek diperbarui.
-2026-12-27| Prompt Factory B selesai dibuat menggunakan AI berbeda.
-2026-12-27| Enam prompt B dan README diunggah ke GitHub.
-2026-12-27| Audit substansi Prompt Factory B oleh Master Control Room dinyatakan lulus.
-2026-12-27| Koreksi README serta sinkronisasi roadmap dan handover disiapkan.
+2026-12-27| Prompt Factory A dan B lulus audit/review substansi MCR.
+2026-12-27| Project Owner menginstruksikan pencatatan persetujuan final A dan B.
+2026-12-27| Struktur prompts/ diputuskan tetap datar; docs/02 diselaraskan.
+2026-12-27| Backup kedua tetap BELUM DIVERIFIKASI karena lokasi/bukti dan uji restore belum tersedia.
 
 ---
 
 AKHIR DOKUMEN HANDOVER
-
-Dokumen ini wajib diperiksa dan diperbarui setiap kali terjadi perubahan fase penting, perpindahan AI, perubahan keputusan, atau perubahan status persetujuan proyek.
