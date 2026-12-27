@@ -2,8 +2,8 @@
 
 > Status dokumen: **APPROVED — PROJECT OWNER**
 > Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)
-> Tanggal revisi: **2026-12-27** | Workstream: **[nomor dan nama workstream sesuai file]**
-> Path GitHub: `[path file sesuai file]`
+> Tanggal revisi: **2026-12-27** | Workstream: **09 — Database & Backend**
+> Path GitHub: `prompts/09-DATABASE-AND-BACKEND-PROMPT.md`
 
 ## 1. Identitas dan Tujuan Workstream
 Workstream 09 menangani **Perancangan Detail Database, Pemodelan Data, dan Arsitektur/Implementasi Backend (Database & Backend)** dalam **MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM**. Tujuannya membangun fondasi data dan layanan backend yang rapi, aman, hemat biaya, dapat dipulihkan, dan tepat guna sesuai kebutuhan nyata setiap proyek—tanpa memaksakan teknologi berat bila solusi ringan sudah memadai.
