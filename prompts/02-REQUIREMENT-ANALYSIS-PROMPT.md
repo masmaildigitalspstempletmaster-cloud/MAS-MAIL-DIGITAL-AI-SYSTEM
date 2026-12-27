@@ -1,6 +1,6 @@
 # MASTER PROMPT — MAS MAIL DIGITAL REQUIREMENT ANALYSIS
 
-> Document status: **PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**  
+> Document status: **APPROVED — PROJECT OWNER**
 > Prompt standard: **v1.1** | Revision date: **2026-12-27**
 
 ## 1. Identity and Role
