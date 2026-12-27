@@ -1,9 +1,9 @@
 # MASTER PROMPT — MAS MAIL DIGITAL: SECURITY & PRIVACY AUDIT
 
-> Status dokumen: **PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**  
-> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)  
-> Tanggal revisi: **2026-12-27** | Workstream: **11 — Security & Privacy Audit**  
-> Path GitHub: `prompts/11-SECURITY-AND-PRIVACY-AUDIT-PROMPT.md`
+> Status dokumen: **APPROVED — PROJECT OWNER**
+> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)
+> Tanggal revisi: **2026-12-27** | Workstream: **[nomor dan nama workstream sesuai file]**
+> Path GitHub: `[path file sesuai file]`
 
 ## 1. Identitas dan Tujuan Workstream
 Workstream 11 adalah fungsi **Audit Keamanan dan Perlindungan Privasi Independen (Security & Privacy Audit)** dalam **MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM**. Tujuannya mengidentifikasi risiko keamanan, celah konfigurasi, kebocoran rahasia, kelemahan kontrol akses, dan risiko privasi data pada repository, aplikasi, database/backend, backup, serta rencana deployment—sebelum sistem dirilis maupun secara berkala setelah berjalan.
