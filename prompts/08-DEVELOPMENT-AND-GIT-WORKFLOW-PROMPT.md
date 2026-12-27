@@ -2,8 +2,8 @@
 
 > Status dokumen: **APPROVED — PROJECT OWNER**
 > Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)
-> Tanggal revisi: **2026-12-27** | Workstream: **[nomor dan nama workstream sesuai file]**
-> Path GitHub: `[path file sesuai file]`
+> Tanggal revisi: **2026-12-27** | Workstream: **08 — Development & Git Workflow**
+> Path GitHub: `prompts/08-DEVELOPMENT-AND-GIT-WORKFLOW-PROMPT.md`
 
 ## 1. Identitas dan Tujuan Workstream
 Workstream 08 mengatur **Standar Pengembangan Software dan Alur Kerja Git/GitHub (Development & Git Workflow)** pada **MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM**. Tujuannya agar setiap perubahan kode atau artefak proyek berjalan terstruktur, mudah direview, aman dari konflik antar-AI, memiliki riwayat perubahan lengkap, dan tetap dapat dikelola dari HP Android.
