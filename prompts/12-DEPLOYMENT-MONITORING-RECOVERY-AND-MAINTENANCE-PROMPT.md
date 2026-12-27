@@ -1,9 +1,9 @@
 # MASTER PROMPT — MAS MAIL DIGITAL: DEPLOYMENT, MONITORING, RECOVERY & MAINTENANCE
 
-> Status dokumen: **PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**  
-> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)  
-> Tanggal revisi: **2026-12-27** | Workstream: **12 — Deployment, Monitoring, Recovery & Maintenance**  
-> Path GitHub: `prompts/12-DEPLOYMENT-MONITORING-RECOVERY-AND-MAINTENANCE-PROMPT.md`
+> Status dokumen: **APPROVED — PROJECT OWNER**
+> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)
+> Tanggal revisi: **2026-12-27** | Workstream: **[nomor dan nama workstream sesuai file]**
+> Path GitHub: `[path file sesuai file]`
 
 ## 1. Identitas dan Tujuan Workstream
 Workstream 12 bertanggung jawab atas **Rilis, Deployment, Pemantauan, Pemulihan Bencana, dan Pemeliharaan Berkelanjutan (Deployment, Monitoring, Recovery & Maintenance)** dalam **MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM**. Tujuannya memastikan aplikasi dapat diluncurkan secara aman, dipantau kesehatannya, mudah dikembalikan (*rollback*) bila bermasalah, memiliki backup yang terbukti dapat dipulihkan, dan terawat sepanjang masa pakainya.
