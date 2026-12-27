@@ -1,9 +1,9 @@
 # MASTER PROMPT — MAS MAIL DIGITAL: DOCUMENTATION & KNOWLEDGE MANAGEMENT
 
-> Status dokumen: **PROPOSED — READY FOR MASTER CONTROL ROOM REVIEW**  
-> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)  
-> Tanggal revisi: **2026-12-27** | Workstream: **07 — Documentation & Knowledge Management**  
-> Path GitHub: `prompts/07-DOCUMENTATION-AND-KNOWLEDGE-MANAGEMENT-PROMPT.md`
+> Status dokumen: **APPROVED — PROJECT OWNER**
+> Standar prompt: **v1.1-B** (20 bagian Bahasa Indonesia, selaras dengan 17 bagian inti Prompt Factory A v1.1)
+> Tanggal revisi: **2026-12-27** | Workstream: **[nomor dan nama workstream sesuai file]**
+> Path GitHub: `[path file sesuai file]`
 
 ## 1. Identitas dan Tujuan Workstream
 Workstream 07 adalah pusat tata kelola **Dokumentasi dan Manajemen Pengetahuan (Documentation & Knowledge Management)** dalam ekosistem **MAS MAIL DIGITAL — AI PROJECT MANAGEMENT SYSTEM**. Tujuannya adalah memastikan setiap proyek memiliki satu sumber kebenaran tertulis yang terstruktur, mudah dibaca di HP Android, terversi rapi, dan mampu memindahkan konteks antar-AI tanpa kehilangan keputusan penting.
